@@ -15,6 +15,6 @@
 ### Paginatable
 ### Permissionable
 ### Timeable
-### Adapters
-#### Auth
-#### Lang
+## Adapters
+### Auth
+### Lang
