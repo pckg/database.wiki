@@ -11,6 +11,7 @@ Package depends on several composer packages:
  - pckg/collection
  - pckg/cache
  - pckg/locale
+
 And some optional packages
  - maximebf/debugbar - for better debugging experience on frontend when developing web applications 
  - fzaninotto/faker - for automatic tests and dummy data retrieval
