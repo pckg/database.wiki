@@ -1,4 +1,4 @@
-Pckg/database provides simple ORM for PDO, MySQL and Faker. Organize your code to records, entities, repositories, define data relations, handle changes with events and many more.
+Pckg/database provides simple ORM for PDO, MySQL and Faker. Organize and map your database to records, entities, repositories, define data relations, handle changes with events and many more. It works really well with [pckg/framework](https://github.com/pckg/framework).
 
 # Installation
 For standalone usage simply require pckg/database in composer.
